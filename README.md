@@ -1,7 +1,4 @@
-# Nuxt Minimal Starter
-
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
-
+# 沙拉互動切版測驗
 ## Setup
 
 Make sure to install dependencies:
